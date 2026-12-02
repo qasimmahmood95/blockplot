@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "coingecko",
-  "fetchedAt": "2026-12-01T01:41:35.455Z",
+  "fetchedAt": "2026-12-02T01:55:56.271Z",
   "series": [
     {
       "date": "2026-07-26",
@@ -1025,6 +1025,14 @@
       "ethDominancePct": 9.78,
       "stablecoinSharePct": 11.69,
       "volume24hUsd": 72553553555
+    },
+    {
+      "date": "2026-12-02",
+      "btcDominancePct": 57.68,
+      "totalMcapUsd": 2076995623368,
+      "ethDominancePct": 9.75,
+      "stablecoinSharePct": 11.63,
+      "volume24hUsd": 72538841202
     }
   ]
 }
