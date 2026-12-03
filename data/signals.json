@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "currency": "usd",
-  "fetchedAt": "2026-12-02T01:55:56.271Z",
-  "asOf": "2026-12-02",
+  "fetchedAt": "2026-12-03T06:52:16.187Z",
+  "asOf": "2026-12-03",
   "thresholds": {
     "volWindowDays": 90,
     "volLowPct": 35,
@@ -22,13 +22,13 @@
   "vol": {
     "state": "normal",
     "since": "2026-08-20",
-    "observations": 104,
+    "observations": 105,
     "pending": null,
     "history": [
       {
         "state": "normal",
-        "since": "2025-12-03",
-        "observations": 126
+        "since": "2025-12-04",
+        "observations": 125
       },
       {
         "state": "high",
@@ -48,20 +48,20 @@
       {
         "state": "normal",
         "since": "2026-08-20",
-        "observations": 104
+        "observations": 105
       }
     ]
   },
   "drawdown": {
     "state": "-30",
     "since": "2026-11-15",
-    "observations": 18,
+    "observations": 19,
     "pending": null,
     "history": [
       {
         "state": "0",
-        "since": "2025-12-03",
-        "observations": 97
+        "since": "2025-12-04",
+        "observations": 96
       },
       {
         "state": "-20",
@@ -91,32 +91,32 @@
       {
         "state": "-30",
         "since": "2026-11-15",
-        "observations": 18
+        "observations": 19
       }
     ]
   },
   "ath": {
     "date": "2025-10-07",
     "price": 124776.68,
-    "latestDate": "2026-12-01",
-    "latestPrice": 59527.99,
-    "fromAthPct": -52.29,
-    "daysSince": 420,
+    "latestDate": "2026-12-02",
+    "latestPrice": 59616.63,
+    "fromAthPct": -52.22,
+    "daysSince": 421,
     "isNew": false
   },
   "cycle": {
     "halvingDate": "2024-04-20",
     "peakMultiple": 1.955,
     "peakDay": 535,
-    "latestMultiple": 0.9327,
-    "latestDay": 955,
+    "latestMultiple": 0.9341,
+    "latestDay": 956,
     "isNew": false
   },
   "dominance": {
-    "latestPct": 57.68,
-    "latestDate": "2026-12-02",
-    "changePp": -1.59,
+    "latestPct": 57.23,
+    "latestDate": "2026-12-03",
+    "changePp": -2.08,
     "overDays": 30,
-    "fromDate": "2026-11-02"
+    "fromDate": "2026-11-03"
   }
 }

@@ -1,18 +1,14 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-02T01:55:56.271Z",
-  "asOf": "2026-12-02",
+  "fetchedAt": "2026-12-03T06:52:16.187Z",
+  "asOf": "2026-12-03",
   "windowDays": 365,
   "rollingVolSource": "blockchain.info",
   "rollingVol": [
     {
       "windowDays": 30,
       "series": [
-        {
-          "date": "2025-12-03",
-          "volPct": 52.05
-        },
         {
           "date": "2025-12-04",
           "volPct": 51.8
@@ -1464,16 +1460,16 @@
         {
           "date": "2026-12-01",
           "volPct": 46.08
+        },
+        {
+          "date": "2026-12-02",
+          "volPct": 45.72
         }
       ]
     },
     {
       "windowDays": 90,
       "series": [
-        {
-          "date": "2025-12-03",
-          "volPct": 41.68
-        },
         {
           "date": "2025-12-04",
           "volPct": 41.97
@@ -2925,16 +2921,16 @@
         {
           "date": "2026-12-01",
           "volPct": 39.98
+        },
+        {
+          "date": "2026-12-02",
+          "volPct": 39.99
         }
       ]
     },
     {
       "windowDays": 365,
       "series": [
-        {
-          "date": "2025-12-03",
-          "volPct": 43
-        },
         {
           "date": "2025-12-04",
           "volPct": 43.06
@@ -4386,19 +4382,19 @@
         {
           "date": "2026-12-01",
           "volPct": 44.41
+        },
+        {
+          "date": "2026-12-02",
+          "volPct": 44.18
         }
       ]
     }
   ],
   "drawdown": {
-    "maxDrawdownPct": -39.56,
+    "maxDrawdownPct": -41.25,
     "peakDate": "2026-01-15",
-    "troughDate": "2026-07-01",
+    "troughDate": "2026-12-03",
     "series": [
-      {
-        "date": "2025-12-03",
-        "drawdownPct": 0
-      },
       {
         "date": "2025-12-04",
         "drawdownPct": 0
@@ -5853,7 +5849,11 @@
       },
       {
         "date": "2026-12-02",
-        "drawdownPct": -38.45
+        "drawdownPct": -38.46
+      },
+      {
+        "date": "2026-12-03",
+        "drawdownPct": -41.25
       }
     ]
   },
@@ -5862,48 +5862,48 @@
       "asset": "btc",
       "periodsPerYear": 365,
       "observations": 365,
-      "firstDate": "2025-12-03",
-      "lastDate": "2026-12-02",
-      "totalReturnPct": -34.69,
-      "annualizedVolPct": 43.67,
-      "sharpe": -0.98,
-      "sortino": -1.32,
-      "maxDrawdownPct": -39.56
+      "firstDate": "2025-12-04",
+      "lastDate": "2026-12-03",
+      "totalReturnPct": -39.07,
+      "annualizedVolPct": 43.84,
+      "sharpe": -1.13,
+      "sortino": -1.52,
+      "maxDrawdownPct": -41.25
     },
     {
       "asset": "eth",
       "periodsPerYear": 365,
       "observations": 364,
-      "firstDate": "2025-12-03",
-      "lastDate": "2026-12-02",
-      "totalReturnPct": -48.01,
-      "annualizedVolPct": 59.61,
-      "sharpe": -1.1,
-      "sortino": -1.51,
+      "firstDate": "2025-12-04",
+      "lastDate": "2026-12-03",
+      "totalReturnPct": -49.11,
+      "annualizedVolPct": 59.72,
+      "sharpe": -1.14,
+      "sortino": -1.55,
       "maxDrawdownPct": -53.35
     },
     {
       "asset": "sp500",
       "periodsPerYear": 252,
-      "observations": 249,
-      "firstDate": "2025-12-03",
-      "lastDate": "2026-11-30",
-      "totalReturnPct": 7.23,
-      "annualizedVolPct": 15.1,
-      "sharpe": 0.47,
-      "sortino": 0.66,
+      "observations": 250,
+      "firstDate": "2025-12-04",
+      "lastDate": "2026-12-02",
+      "totalReturnPct": 7.94,
+      "annualizedVolPct": 15.09,
+      "sharpe": 0.51,
+      "sortino": 0.72,
       "maxDrawdownPct": -11.62
     },
     {
       "asset": "gold",
       "periodsPerYear": 252,
       "observations": 251,
-      "firstDate": "2025-12-03",
-      "lastDate": "2026-12-02",
-      "totalReturnPct": -14.63,
-      "annualizedVolPct": 29.32,
-      "sharpe": -0.54,
-      "sortino": -0.7,
+      "firstDate": "2025-12-04",
+      "lastDate": "2026-12-03",
+      "totalReturnPct": -12.74,
+      "annualizedVolPct": 29.36,
+      "sharpe": -0.47,
+      "sortino": -0.61,
       "maxDrawdownPct": -33.9
     }
   ]
