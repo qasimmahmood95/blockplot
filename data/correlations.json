@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-03T06:52:16.187Z",
-  "asOf": "2026-12-03",
+  "fetchedAt": "2026-12-04T07:42:55.247Z",
+  "asOf": "2026-12-04",
   "windowDays": 90,
   "minObs": 40,
   "regimeThreshold": 0.25,
@@ -13092,6 +13092,10 @@
         {
           "date": "2026-12-01",
           "corr": 0.93
+        },
+        {
+          "date": "2026-12-02",
+          "corr": 0.93
         }
       ],
       "regimes": [
@@ -13108,9 +13112,9 @@
           "regime": "positive",
           "startDate": "2018-01-16",
           "confirmedFrom": "2018-01-16",
-          "endDate": "2026-12-01",
-          "observations": 3242,
-          "days": 3242,
+          "endDate": "2026-12-02",
+          "observations": 3243,
+          "days": 3243,
           "meanCorr": 0.83
         }
       ]
@@ -23003,6 +23007,10 @@
         {
           "date": "2026-12-01",
           "corr": 0.65
+        },
+        {
+          "date": "2026-12-02",
+          "corr": 0.64
         }
       ],
       "regimes": [
@@ -23145,9 +23153,9 @@
           "regime": "positive",
           "startDate": "2025-08-01",
           "confirmedFrom": "2025-08-01",
-          "endDate": "2026-12-01",
-          "observations": 336,
-          "days": 488,
+          "endDate": "2026-12-02",
+          "observations": 337,
+          "days": 489,
           "meanCorr": 0.49
         }
       ]
@@ -33048,6 +33056,10 @@
         {
           "date": "2026-12-01",
           "corr": 0.48
+        },
+        {
+          "date": "2026-12-02",
+          "corr": 0.43
         }
       ],
       "regimes": [
@@ -33226,9 +33238,9 @@
           "regime": "positive",
           "startDate": "2026-06-05",
           "confirmedFrom": "2026-06-05",
-          "endDate": "2026-12-01",
-          "observations": 124,
-          "days": 180,
+          "endDate": "2026-12-02",
+          "observations": 125,
+          "days": 181,
           "meanCorr": 0.47
         }
       ]
@@ -43129,6 +43141,10 @@
         {
           "date": "2026-12-01",
           "corr": -0.08
+        },
+        {
+          "date": "2026-12-02",
+          "corr": 0
         }
       ],
       "regimes": [
@@ -43280,10 +43296,10 @@
           "regime": "neutral",
           "startDate": "2026-11-17",
           "confirmedFrom": "2026-11-17",
-          "endDate": "2026-12-01",
-          "observations": 10,
-          "days": 15,
-          "meanCorr": -0.14
+          "endDate": "2026-12-02",
+          "observations": 11,
+          "days": 16,
+          "meanCorr": -0.13
         }
       ]
     },
@@ -43292,10 +43308,6 @@
       "a": "eth",
       "b": "sp500",
       "series": [
-        {
-          "date": "2025-12-02",
-          "corr": 0.64
-        },
         {
           "date": "2025-12-03",
           "corr": 0.65
@@ -44295,6 +44307,10 @@
         {
           "date": "2026-12-01",
           "corr": 0.61
+        },
+        {
+          "date": "2026-12-02",
+          "corr": 0.61
         }
       ],
       "regimes": [
@@ -44302,9 +44318,9 @@
           "regime": "positive",
           "startDate": "2024-06-06",
           "confirmedFrom": "2024-06-06",
-          "endDate": "2026-12-01",
-          "observations": 624,
-          "days": 909,
+          "endDate": "2026-12-02",
+          "observations": 625,
+          "days": 910,
           "meanCorr": 0.48
         }
       ]
@@ -44314,10 +44330,6 @@
       "a": "eth",
       "b": "gold",
       "series": [
-        {
-          "date": "2025-12-04",
-          "corr": 0.21
-        },
         {
           "date": "2025-12-05",
           "corr": 0.21
@@ -45311,8 +45323,16 @@
           "corr": 0.43
         },
         {
+          "date": "2026-12-02",
+          "corr": 0.39
+        },
+        {
           "date": "2026-12-03",
           "corr": 0.36
+        },
+        {
+          "date": "2026-12-04",
+          "corr": 0.38
         }
       ],
       "regimes": [
@@ -45329,9 +45349,9 @@
           "regime": "positive",
           "startDate": "2026-06-05",
           "confirmedFrom": "2026-06-05",
-          "endDate": "2026-12-03",
-          "observations": 125,
-          "days": 182,
+          "endDate": "2026-12-04",
+          "observations": 127,
+          "days": 183,
           "meanCorr": 0.44
         }
       ]
@@ -45341,10 +45361,6 @@
       "a": "eth",
       "b": "dxy",
       "series": [
-        {
-          "date": "2025-12-04",
-          "corr": -0.05
-        },
         {
           "date": "2025-12-05",
           "corr": -0.05
@@ -46338,8 +46354,16 @@
           "corr": -0.09
         },
         {
+          "date": "2026-12-02",
+          "corr": -0.03
+        },
+        {
           "date": "2026-12-03",
-          "corr": -0.04
+          "corr": -0.03
+        },
+        {
+          "date": "2026-12-04",
+          "corr": -0.03
         }
       ],
       "regimes": [
@@ -46383,10 +46407,10 @@
           "regime": "neutral",
           "startDate": "2026-11-17",
           "confirmedFrom": "2026-11-17",
-          "endDate": "2026-12-03",
-          "observations": 11,
-          "days": 17,
-          "meanCorr": -0.13
+          "endDate": "2026-12-04",
+          "observations": 13,
+          "days": 18,
+          "meanCorr": -0.11
         }
       ]
     },
@@ -48467,10 +48491,6 @@
       "b": "dxy",
       "series": [
         {
-          "date": "2025-12-04",
-          "corr": -0.22
-        },
-        {
           "date": "2025-12-05",
           "corr": -0.22
         },
@@ -49468,6 +49488,10 @@
         },
         {
           "date": "2026-12-03",
+          "corr": -0.07
+        },
+        {
+          "date": "2026-12-04",
           "corr": -0.08
         }
       ],
@@ -49503,10 +49527,10 @@
           "regime": "negative",
           "startDate": "2026-06-17",
           "confirmedFrom": "2026-06-17",
-          "endDate": "2026-12-03",
-          "observations": 118,
-          "days": 170,
-          "meanCorr": -0.49
+          "endDate": "2026-12-04",
+          "observations": 119,
+          "days": 171,
+          "meanCorr": -0.48
         }
       ]
     }
