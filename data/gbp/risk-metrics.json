@@ -1,18 +1,14 @@
 {
   "schemaVersion": 2,
   "currency": "gbp",
-  "fetchedAt": "2026-12-04T20:38:24.509Z",
-  "asOf": "2026-12-04",
+  "fetchedAt": "2026-12-05T07:15:02.134Z",
+  "asOf": "2026-12-05",
   "windowDays": 365,
   "rollingVolSource": "blockchain.info",
   "rollingVol": [
     {
       "windowDays": 30,
       "series": [
-        {
-          "date": "2025-12-05",
-          "volPct": 46.98
-        },
         {
           "date": "2025-12-06",
           "volPct": 47.12
@@ -1475,10 +1471,6 @@
       "windowDays": 90,
       "series": [
         {
-          "date": "2025-12-05",
-          "volPct": 41.12
-        },
-        {
           "date": "2025-12-06",
           "volPct": 41.53
         },
@@ -2940,10 +2932,6 @@
       "windowDays": 365,
       "series": [
         {
-          "date": "2025-12-05",
-          "volPct": 42.66
-        },
-        {
           "date": "2025-12-06",
           "volPct": 42.72
         },
@@ -4403,29 +4391,25 @@
     }
   ],
   "drawdown": {
-    "maxDrawdownPct": -47.92,
+    "maxDrawdownPct": -52.14,
     "peakDate": "2026-01-15",
-    "troughDate": "2026-12-04",
+    "troughDate": "2026-12-05",
     "series": [
       {
-        "date": "2025-12-05",
+        "date": "2025-12-06",
         "drawdownPct": 0
       },
       {
-        "date": "2025-12-06",
-        "drawdownPct": -3.1
-      },
-      {
         "date": "2025-12-07",
-        "drawdownPct": -3.14
+        "drawdownPct": -0.04
       },
       {
         "date": "2025-12-08",
-        "drawdownPct": -1.74
+        "drawdownPct": 0
       },
       {
         "date": "2025-12-09",
-        "drawdownPct": -1.46
+        "drawdownPct": 0
       },
       {
         "date": "2025-12-10",
@@ -5865,7 +5849,11 @@
       },
       {
         "date": "2026-12-04",
-        "drawdownPct": -47.92
+        "drawdownPct": -43.52
+      },
+      {
+        "date": "2026-12-05",
+        "drawdownPct": -52.14
       }
     ]
   },
@@ -5874,47 +5862,47 @@
       "asset": "btc",
       "periodsPerYear": 365,
       "observations": 365,
-      "firstDate": "2025-12-05",
-      "lastDate": "2026-12-04",
-      "totalReturnPct": -45.45,
-      "annualizedVolPct": 46.97,
-      "sharpe": -1.29,
-      "sortino": -1.64,
-      "maxDrawdownPct": -47.92
+      "firstDate": "2025-12-06",
+      "lastDate": "2026-12-05",
+      "totalReturnPct": -48.27,
+      "annualizedVolPct": 47.25,
+      "sharpe": -1.4,
+      "sortino": -1.77,
+      "maxDrawdownPct": -52.14
     },
     {
       "asset": "eth",
       "periodsPerYear": 365,
       "observations": 365,
-      "firstDate": "2025-12-05",
-      "lastDate": "2026-12-04",
-      "totalReturnPct": -47.99,
-      "annualizedVolPct": 57.72,
-      "sharpe": -1.14,
-      "sortino": -1.54,
-      "maxDrawdownPct": -52.91
+      "firstDate": "2025-12-06",
+      "lastDate": "2026-12-05",
+      "totalReturnPct": -52.55,
+      "annualizedVolPct": 59,
+      "sharpe": -1.27,
+      "sortino": -1.69,
+      "maxDrawdownPct": -56.68
     },
     {
       "asset": "sp500",
       "periodsPerYear": 252,
-      "observations": 250,
-      "firstDate": "2025-12-05",
+      "observations": 249,
+      "firstDate": "2025-12-08",
       "lastDate": "2026-12-03",
-      "totalReturnPct": 10.8,
-      "annualizedVolPct": 15.08,
-      "sharpe": 0.69,
-      "sortino": 0.99,
+      "totalReturnPct": 11.04,
+      "annualizedVolPct": 15.1,
+      "sharpe": 0.7,
+      "sortino": 1.01,
       "maxDrawdownPct": -10.9
     },
     {
       "asset": "gold",
       "periodsPerYear": 252,
-      "observations": 251,
-      "firstDate": "2025-12-05",
+      "observations": 250,
+      "firstDate": "2025-12-08",
       "lastDate": "2026-12-04",
-      "totalReturnPct": -7.57,
-      "annualizedVolPct": 28.1,
-      "sharpe": -0.28,
+      "totalReturnPct": -7.69,
+      "annualizedVolPct": 28.13,
+      "sharpe": -0.29,
       "sortino": -0.37,
       "maxDrawdownPct": -32.5
     }
