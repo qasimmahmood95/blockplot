@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2026-12-05T07:15:02.134Z",
+  "fetchedAt": "2026-12-05T20:15:49.888Z",
   "asOf": "2026-12-05",
   "thresholds": {
     "volWindowDays": 90,
@@ -22,7 +22,7 @@
   "vol": {
     "state": "normal",
     "since": "2026-08-20",
-    "observations": 107,
+    "observations": 108,
     "pending": null,
     "history": [
       {
@@ -38,7 +38,7 @@
       {
         "state": "normal",
         "since": "2026-08-20",
-        "observations": 107
+        "observations": 108
       }
     ]
   },
@@ -97,24 +97,24 @@
   "ath": {
     "date": "2025-10-07",
     "price": 93082.19321148824,
-    "latestDate": "2026-12-04",
-    "latestPrice": 40873.02494401112,
-    "fromAthPct": -56.09,
-    "daysSince": 423,
+    "latestDate": "2026-12-05",
+    "latestPrice": 34894.64823538497,
+    "fromAthPct": -62.51,
+    "daysSince": 424,
     "isNew": false
   },
   "cycle": {
     "halvingDate": "2024-04-20",
     "peakMultiple": 1.8146,
     "peakDay": 535,
-    "latestMultiple": 0.7968,
-    "latestDay": 958,
+    "latestMultiple": 0.6802,
+    "latestDay": 959,
     "isNew": false
   },
   "dominance": {
-    "latestPct": 53.42,
+    "latestPct": 53.14,
     "latestDate": "2026-12-05",
-    "changePp": -5.79,
+    "changePp": -6.07,
     "overDays": 30,
     "fromDate": "2026-11-05"
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2026-12-05T07:15:02.134Z",
-  "asOf": "2026-12-04",
+  "fetchedAt": "2026-12-05T20:15:49.888Z",
+  "asOf": "2026-12-05",
   "minAnnualiseDays": 365,
   "years": [
     {
@@ -104,7 +104,7 @@
     {
       "year": 2026,
       "basisDate": "2025-12-31",
-      "closeDate": "2026-12-04",
+      "closeDate": "2026-12-05",
       "whole": false
     }
   ],
@@ -224,9 +224,9 @@
     {
       "buyYear": 2010,
       "sellYear": 2026,
-      "totalPct": 89762901.78,
-      "annualPct": 132.33,
-      "days": 5939
+      "totalPct": 76633532.47,
+      "annualPct": 130.05,
+      "days": 5940
     },
     {
       "buyYear": 2011,
@@ -336,9 +336,9 @@
     {
       "buyYear": 2011,
       "sellYear": 2026,
-      "totalPct": 21150327.97,
-      "annualPct": 115.96,
-      "days": 5817
+      "totalPct": 18056717.31,
+      "annualPct": 113.8,
+      "days": 5818
     },
     {
       "buyYear": 2012,
@@ -441,9 +441,9 @@
     {
       "buyYear": 2012,
       "sellYear": 2026,
-      "totalPct": 1416282.9,
-      "annualPct": 89.71,
-      "days": 5452
+      "totalPct": 1209112.75,
+      "annualPct": 87.69,
+      "days": 5453
     },
     {
       "buyYear": 2013,
@@ -539,9 +539,9 @@
     {
       "buyYear": 2013,
       "sellYear": 2026,
-      "totalPct": 486852.24,
-      "annualPct": 84,
-      "days": 5086
+      "totalPct": 415627.18,
+      "annualPct": 81.9,
+      "days": 5087
     },
     {
       "buyYear": 2014,
@@ -630,9 +630,9 @@
     {
       "buyYear": 2014,
       "sellYear": 2026,
-      "totalPct": 9080.2,
-      "annualPct": 41.86,
-      "days": 4721
+      "totalPct": 7737.44,
+      "annualPct": 40.12,
+      "days": 4722
     },
     {
       "buyYear": 2015,
@@ -714,9 +714,9 @@
     {
       "buyYear": 2015,
       "sellYear": 2026,
-      "totalPct": 20385.14,
-      "annualPct": 56.25,
-      "days": 4356
+      "totalPct": 17388.84,
+      "annualPct": 54.17,
+      "days": 4357
     },
     {
       "buyYear": 2016,
@@ -791,9 +791,9 @@
     {
       "buyYear": 2016,
       "sellYear": 2026,
-      "totalPct": 14057.57,
-      "annualPct": 57.34,
-      "days": 3991
+      "totalPct": 11986.78,
+      "annualPct": 55.07,
+      "days": 3992
     },
     {
       "buyYear": 2017,
@@ -861,9 +861,9 @@
     {
       "buyYear": 2017,
       "sellYear": 2026,
-      "totalPct": 5152.25,
-      "annualPct": 49.05,
-      "days": 3625
+      "totalPct": 4384.02,
+      "annualPct": 46.68,
+      "days": 3626
     },
     {
       "buyYear": 2018,
@@ -924,9 +924,9 @@
     {
       "buyYear": 2018,
       "sellYear": 2026,
-      "totalPct": 338.04,
-      "annualPct": 18,
-      "days": 3260
+      "totalPct": 273.97,
+      "annualPct": 15.92,
+      "days": 3261
     },
     {
       "buyYear": 2019,
@@ -980,9 +980,9 @@
     {
       "buyYear": 2019,
       "sellYear": 2026,
-      "totalPct": 1253.53,
-      "annualPct": 38.92,
-      "days": 2895
+      "totalPct": 1055.55,
+      "annualPct": 36.16,
+      "days": 2896
     },
     {
       "buyYear": 2020,
@@ -1029,9 +1029,9 @@
     {
       "buyYear": 2020,
       "sellYear": 2026,
-      "totalPct": 647.53,
-      "annualPct": 33.7,
-      "days": 2530
+      "totalPct": 538.19,
+      "annualPct": 30.67,
+      "days": 2531
     },
     {
       "buyYear": 2021,
@@ -1071,9 +1071,9 @@
     {
       "buyYear": 2021,
       "sellYear": 2026,
-      "totalPct": 93.33,
-      "annualPct": 11.77,
-      "days": 2164
+      "totalPct": 65.05,
+      "annualPct": 8.82,
+      "days": 2165
     },
     {
       "buyYear": 2022,
@@ -1106,9 +1106,9 @@
     {
       "buyYear": 2022,
       "sellYear": 2026,
-      "totalPct": 16.89,
-      "annualPct": 3.22,
-      "days": 1799
+      "totalPct": -0.21,
+      "annualPct": -0.04,
+      "days": 1800
     },
     {
       "buyYear": 2023,
@@ -1134,9 +1134,9 @@
     {
       "buyYear": 2023,
       "sellYear": 2026,
-      "totalPct": 196.11,
-      "annualPct": 31.85,
-      "days": 1434
+      "totalPct": 152.8,
+      "annualPct": 26.62,
+      "days": 1435
     },
     {
       "buyYear": 2024,
@@ -1155,9 +1155,9 @@
     {
       "buyYear": 2024,
       "sellYear": 2026,
-      "totalPct": 23.3,
-      "annualPct": 7.42,
-      "days": 1069
+      "totalPct": 5.27,
+      "annualPct": 1.77,
+      "days": 1070
     },
     {
       "buyYear": 2025,
@@ -1169,21 +1169,21 @@
     {
       "buyYear": 2025,
       "sellYear": 2026,
-      "totalPct": -44.73,
-      "annualPct": -26.51,
-      "days": 703
+      "totalPct": -52.81,
+      "annualPct": -32.27,
+      "days": 704
     },
     {
       "buyYear": 2026,
       "sellYear": 2026,
-      "totalPct": -37.75,
+      "totalPct": -46.86,
       "annualPct": null,
-      "days": 338
+      "days": 339
     }
   ],
   "summary": {
     "count": 153,
-    "positive": 143,
+    "positive": 142,
     "best": {
       "buyYear": 2013,
       "sellYear": 2013,
@@ -1197,10 +1197,10 @@
       "totalPct": -67.64
     },
     "longestLosing": {
-      "buyYear": 2018,
-      "sellYear": 2019,
-      "totalPct": -41.4,
-      "days": 730
+      "buyYear": 2022,
+      "sellYear": 2026,
+      "totalPct": -0.21,
+      "days": 1800
     },
     "safeYears": 3
   }
