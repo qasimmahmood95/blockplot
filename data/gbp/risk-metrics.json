@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "currency": "gbp",
-  "fetchedAt": "2026-12-06T07:01:21.021Z",
+  "fetchedAt": "2026-12-06T20:17:02.359Z",
   "asOf": "2026-12-06",
   "windowDays": 365,
   "rollingVolSource": "blockchain.info",
@@ -1464,6 +1464,10 @@
         {
           "date": "2026-12-05",
           "volPct": 73.15
+        },
+        {
+          "date": "2026-12-06",
+          "volPct": 73.19
         }
       ]
     },
@@ -2925,6 +2929,10 @@
         {
           "date": "2026-12-05",
           "volPct": 53.52
+        },
+        {
+          "date": "2026-12-06",
+          "volPct": 54.26
         }
       ]
     },
@@ -4386,14 +4394,18 @@
         {
           "date": "2026-12-05",
           "volPct": 47.16
+        },
+        {
+          "date": "2026-12-06",
+          "volPct": 47.34
         }
       ]
     }
   ],
   "drawdown": {
-    "maxDrawdownPct": -53.56,
+    "maxDrawdownPct": -51.55,
     "peakDate": "2026-01-15",
-    "troughDate": "2026-12-06",
+    "troughDate": "2026-12-05",
     "series": [
       {
         "date": "2025-12-07",
@@ -5853,7 +5865,7 @@
       },
       {
         "date": "2026-12-06",
-        "drawdownPct": -53.56
+        "drawdownPct": -50.25
       }
     ]
   },
@@ -5864,23 +5876,23 @@
       "observations": 365,
       "firstDate": "2025-12-07",
       "lastDate": "2026-12-06",
-      "totalReturnPct": -49.78,
-      "annualizedVolPct": 47.01,
-      "sharpe": -1.47,
-      "sortino": -1.86,
-      "maxDrawdownPct": -53.56
+      "totalReturnPct": -46.2,
+      "annualizedVolPct": 46.92,
+      "sharpe": -1.32,
+      "sortino": -1.69,
+      "maxDrawdownPct": -51.55
     },
     {
       "asset": "eth",
       "periodsPerYear": 365,
-      "observations": 364,
+      "observations": 365,
       "firstDate": "2025-12-07",
       "lastDate": "2026-12-06",
-      "totalReturnPct": -53.3,
-      "annualizedVolPct": 59.08,
-      "sharpe": -1.3,
-      "sortino": -1.73,
-      "maxDrawdownPct": -57.03
+      "totalReturnPct": -51.22,
+      "annualizedVolPct": 60.03,
+      "sharpe": -1.2,
+      "sortino": -1.61,
+      "maxDrawdownPct": -59.06
     },
     {
       "asset": "sp500",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "blockchain.info",
   "currency": "gbp",
-  "fetchedAt": "2026-12-06T07:01:21.021Z",
-  "asOf": "2026-12-05",
+  "fetchedAt": "2026-12-06T20:17:02.359Z",
+  "asOf": "2026-12-06",
   "cycles": [
     {
       "cycle": 1,
@@ -20518,6 +20518,10 @@
         {
           "day": 959,
           "multiple": 0.6802
+        },
+        {
+          "day": 960,
+          "multiple": 0.6459
         }
       ]
     }
