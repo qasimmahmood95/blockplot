@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2026-12-05T20:15:49.888Z",
-  "asOf": "2026-12-05",
+  "fetchedAt": "2026-12-06T07:01:21.021Z",
+  "asOf": "2026-12-06",
   "thresholds": {
     "volWindowDays": 90,
     "volLowPct": 35,
@@ -27,8 +27,8 @@
     "history": [
       {
         "state": "normal",
-        "since": "2025-12-06",
-        "observations": 224
+        "since": "2025-12-07",
+        "observations": 223
       },
       {
         "state": "low",
@@ -45,17 +45,17 @@
   "drawdown": {
     "state": "-30",
     "since": "2026-11-15",
-    "observations": 21,
+    "observations": 22,
     "pending": {
       "state": "-50",
       "since": "2026-12-05",
-      "observations": 1
+      "observations": 2
     },
     "history": [
       {
         "state": "0",
-        "since": "2025-12-06",
-        "observations": 74
+        "since": "2025-12-07",
+        "observations": 73
       },
       {
         "state": "-30",
@@ -90,7 +90,7 @@
       {
         "state": "-30",
         "since": "2026-11-15",
-        "observations": 21
+        "observations": 22
       }
     ]
   },
@@ -112,10 +112,10 @@
     "isNew": false
   },
   "dominance": {
-    "latestPct": 53.14,
-    "latestDate": "2026-12-05",
-    "changePp": -6.07,
+    "latestPct": 52.82,
+    "latestDate": "2026-12-06",
+    "changePp": -6.35,
     "overDays": 30,
-    "fromDate": "2026-11-05"
+    "fromDate": "2026-11-06"
   }
 }
