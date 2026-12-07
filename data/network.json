@@ -1,17 +1,13 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-06T20:17:02.359Z",
-  "asOf": "2026-12-05",
+  "fetchedAt": "2026-12-07T07:38:52.169Z",
+  "asOf": "2026-12-06",
   "keepDays": 730,
   "hashRate": {
     "unit": "EH/s",
-    "average7d": 972.6,
-    "change30dPct": -5.9,
+    "average7d": 986,
+    "change30dPct": -3.82,
     "series": [
-      {
-        "date": "2024-12-06",
-        "value": 702.56
-      },
       {
         "date": "2024-12-07",
         "value": 733.55
@@ -2915,18 +2911,18 @@
       {
         "date": "2026-12-05",
         "value": 988.1
+      },
+      {
+        "date": "2026-12-06",
+        "value": 1024.16
       }
     ]
   },
   "txCount": {
     "unit": "tx/day",
-    "average30d": 562687,
-    "change30dPct": -13.51,
+    "average30d": 565818,
+    "change30dPct": -14.5,
     "series": [
-      {
-        "date": "2024-12-06",
-        "value": 414643
-      },
       {
         "date": "2024-12-07",
         "value": 456101
@@ -5830,19 +5826,19 @@
       {
         "date": "2026-12-05",
         "value": 402448
+      },
+      {
+        "date": "2026-12-06",
+        "value": 508253
       }
     ]
   },
   "feePerTx": {
     "unit": "sats/tx",
-    "average30d": 700,
-    "change30dPct": 113.68,
-    "percentile": 97,
+    "average30d": 695,
+    "change30dPct": 117.79,
+    "percentile": 46,
     "series": [
-      {
-        "date": "2024-12-06",
-        "value": 3426
-      },
       {
         "date": "2024-12-07",
         "value": 4180
@@ -8746,13 +8742,17 @@
       {
         "date": "2026-12-05",
         "value": 2600
+      },
+      {
+        "date": "2026-12-06",
+        "value": 646
       }
     ]
   },
   "fees": {
     "source": "mempool.space",
     "tiers": {
-      "fastestFee": 1,
+      "fastestFee": 2,
       "halfHourFee": 1,
       "hourFee": 1,
       "economyFee": 1,

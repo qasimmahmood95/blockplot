@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2026-12-06T20:17:02.359Z",
-  "asOf": "2026-12-06",
+  "fetchedAt": "2026-12-07T07:38:52.169Z",
+  "asOf": "2026-12-07",
   "thresholds": {
     "volWindowDays": 90,
     "volLowPct": 35,
@@ -17,7 +17,7 @@
   },
   "rawSpans": {
     "vol": 5,
-    "drawdown": 47
+    "drawdown": 48
   },
   "vol": {
     "state": "normal",
@@ -27,8 +27,8 @@
     "history": [
       {
         "state": "normal",
-        "since": "2025-12-07",
-        "observations": 223
+        "since": "2025-12-08",
+        "observations": 222
       },
       {
         "state": "low",
@@ -45,17 +45,13 @@
   "drawdown": {
     "state": "-30",
     "since": "2026-11-15",
-    "observations": 22,
-    "pending": {
-      "state": "-50",
-      "since": "2026-12-05",
-      "observations": 2
-    },
+    "observations": 23,
+    "pending": null,
     "history": [
       {
         "state": "0",
-        "since": "2025-12-07",
-        "observations": 73
+        "since": "2025-12-08",
+        "observations": 72
       },
       {
         "state": "-30",
@@ -90,7 +86,7 @@
       {
         "state": "-30",
         "since": "2026-11-15",
-        "observations": 22
+        "observations": 23
       }
     ]
   },
@@ -98,8 +94,8 @@
     "date": "2025-10-07",
     "price": 93082.19321148824,
     "latestDate": "2026-12-06",
-    "latestPrice": 33133.91905948882,
-    "fromAthPct": -64.4,
+    "latestPrice": 33222.99019229284,
+    "fromAthPct": -64.31,
     "daysSince": 425,
     "isNew": false
   },
@@ -107,15 +103,15 @@
     "halvingDate": "2024-04-20",
     "peakMultiple": 1.8146,
     "peakDay": 535,
-    "latestMultiple": 0.6459,
+    "latestMultiple": 0.6477,
     "latestDay": 960,
     "isNew": false
   },
   "dominance": {
-    "latestPct": 54.7,
-    "latestDate": "2026-12-06",
-    "changePp": -4.47,
+    "latestPct": 55.25,
+    "latestDate": "2026-12-07",
+    "changePp": -4.09,
     "overDays": 30,
-    "fromDate": "2026-11-06"
+    "fromDate": "2026-11-07"
   }
 }
