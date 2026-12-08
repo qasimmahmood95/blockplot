@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "blockchain.info",
   "currency": "usd",
-  "fetchedAt": "2026-12-08T01:45:25.889Z",
-  "asOf": "2026-12-07",
+  "fetchedAt": "2026-12-08T18:00:52.101Z",
+  "asOf": "2026-12-08",
   "months": [
     {
       "year": 2010,
@@ -983,7 +983,7 @@
     {
       "year": 2026,
       "month": 12,
-      "returnPct": -22.62
+      "returnPct": -20.82
     }
   ],
   "years": [
@@ -1053,7 +1053,7 @@
     },
     {
       "year": 2026,
-      "returnPct": -47.51
+      "returnPct": -46.29
     }
   ]
 }

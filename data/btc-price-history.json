@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "blockchain.info",
   "currency": "usd",
-  "fetchedAt": "2026-12-08T01:45:25.889Z",
+  "fetchedAt": "2026-12-08T18:00:52.101Z",
   "series": [
     {
       "date": "2010-08-18",
@@ -23827,6 +23827,10 @@
     {
       "date": "2026-12-07",
       "price": 46413.1
+    },
+    {
+      "date": "2026-12-08",
+      "price": 47490.39
     }
   ]
 }
