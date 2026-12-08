@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "currency": "usd",
-  "fetchedAt": "2026-12-07T07:38:52.169Z",
-  "asOf": "2026-12-07",
+  "fetchedAt": "2026-12-08T01:45:25.889Z",
+  "asOf": "2026-12-08",
   "thresholds": {
     "volWindowDays": 90,
     "volLowPct": 35,
@@ -22,13 +22,13 @@
   "vol": {
     "state": "normal",
     "since": "2026-08-20",
-    "observations": 109,
+    "observations": 110,
     "pending": null,
     "history": [
       {
         "state": "normal",
-        "since": "2025-12-08",
-        "observations": 121
+        "since": "2025-12-09",
+        "observations": 120
       },
       {
         "state": "high",
@@ -48,24 +48,24 @@
       {
         "state": "normal",
         "since": "2026-08-20",
-        "observations": 109
+        "observations": 110
       }
     ]
   },
   "drawdown": {
     "state": "-30",
     "since": "2026-11-15",
-    "observations": 23,
+    "observations": 24,
     "pending": {
       "state": "-50",
       "since": "2026-12-05",
-      "observations": 3
+      "observations": 4
     },
     "history": [
       {
         "state": "0",
-        "since": "2025-12-08",
-        "observations": 92
+        "since": "2025-12-09",
+        "observations": 91
       },
       {
         "state": "-20",
@@ -95,32 +95,32 @@
       {
         "state": "-30",
         "since": "2026-11-15",
-        "observations": 23
+        "observations": 24
       }
     ]
   },
   "ath": {
     "date": "2025-10-07",
     "price": 124776.68,
-    "latestDate": "2026-12-06",
-    "latestPrice": 43020.45,
-    "fromAthPct": -65.52,
-    "daysSince": 425,
+    "latestDate": "2026-12-07",
+    "latestPrice": 46413.1,
+    "fromAthPct": -62.8,
+    "daysSince": 426,
     "isNew": false
   },
   "cycle": {
     "halvingDate": "2024-04-20",
     "peakMultiple": 1.955,
     "peakDay": 535,
-    "latestMultiple": 0.6741,
-    "latestDay": 960,
+    "latestMultiple": 0.7272,
+    "latestDay": 961,
     "isNew": false
   },
   "dominance": {
-    "latestPct": 55.25,
-    "latestDate": "2026-12-07",
-    "changePp": -4.09,
+    "latestPct": 54.18,
+    "latestDate": "2026-12-08",
+    "changePp": -5.84,
     "overDays": 30,
-    "fromDate": "2026-11-07"
+    "fromDate": "2026-11-08"
   }
 }
