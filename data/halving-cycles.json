@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "blockchain.info",
   "currency": "usd",
-  "fetchedAt": "2026-12-09T03:38:58.513Z",
-  "asOf": "2026-12-08",
+  "fetchedAt": "2026-12-09T20:29:53.765Z",
+  "asOf": "2026-12-09",
   "cycles": [
     {
       "cycle": 1,
@@ -20530,6 +20530,10 @@
         {
           "day": 962,
           "multiple": 0.7441
+        },
+        {
+          "day": 963,
+          "multiple": 0.7404
         }
       ]
     }

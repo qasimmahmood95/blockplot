@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currency": "usd",
-  "fetchedAt": "2026-12-09T03:38:58.513Z",
+  "fetchedAt": "2026-12-09T20:29:53.765Z",
   "asOf": "2026-12-09",
   "thresholds": {
     "volWindowDays": 90,
@@ -17,12 +17,12 @@
   },
   "rawSpans": {
     "vol": 9,
-    "drawdown": 49
+    "drawdown": 50
   },
   "vol": {
     "state": "normal",
     "since": "2026-08-20",
-    "observations": 111,
+    "observations": 112,
     "pending": null,
     "history": [
       {
@@ -48,7 +48,7 @@
       {
         "state": "normal",
         "since": "2026-08-20",
-        "observations": 111
+        "observations": 112
       }
     ]
   },
@@ -56,11 +56,7 @@
     "state": "-30",
     "since": "2026-11-15",
     "observations": 25,
-    "pending": {
-      "state": "-50",
-      "since": "2026-12-05",
-      "observations": 5
-    },
+    "pending": null,
     "history": [
       {
         "state": "0",
@@ -102,24 +98,24 @@
   "ath": {
     "date": "2025-10-07",
     "price": 124776.68,
-    "latestDate": "2026-12-08",
-    "latestPrice": 47490.39,
-    "fromAthPct": -61.94,
-    "daysSince": 427,
+    "latestDate": "2026-12-09",
+    "latestPrice": 47253.44,
+    "fromAthPct": -62.13,
+    "daysSince": 428,
     "isNew": false
   },
   "cycle": {
     "halvingDate": "2024-04-20",
     "peakMultiple": 1.955,
     "peakDay": 535,
-    "latestMultiple": 0.7441,
-    "latestDay": 962,
+    "latestMultiple": 0.7404,
+    "latestDay": 963,
     "isNew": false
   },
   "dominance": {
-    "latestPct": 54.3,
+    "latestPct": 55.11,
     "latestDate": "2026-12-09",
-    "changePp": -5.3,
+    "changePp": -4.49,
     "overDays": 30,
     "fromDate": "2026-11-09"
   }
