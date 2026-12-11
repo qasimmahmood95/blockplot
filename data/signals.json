@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "currency": "usd",
-  "fetchedAt": "2026-12-10T14:06:57.590Z",
-  "asOf": "2026-12-10",
+  "fetchedAt": "2026-12-11T09:06:27.275Z",
+  "asOf": "2026-12-11",
   "thresholds": {
     "volWindowDays": 90,
     "volLowPct": 35,
@@ -17,7 +17,7 @@
   },
   "rawSpans": {
     "vol": 9,
-    "drawdown": 49
+    "drawdown": 51
   },
   "vol": {
     "state": "normal",
@@ -27,8 +27,8 @@
     "history": [
       {
         "state": "normal",
-        "since": "2025-12-11",
-        "observations": 118
+        "since": "2025-12-12",
+        "observations": 117
       },
       {
         "state": "high",
@@ -55,17 +55,17 @@
   "drawdown": {
     "state": "-30",
     "since": "2026-11-15",
-    "observations": 26,
+    "observations": 27,
     "pending": {
       "state": "-50",
-      "since": "2026-12-05",
-      "observations": 6
+      "since": "2026-12-11",
+      "observations": 1
     },
     "history": [
       {
         "state": "0",
-        "since": "2025-12-11",
-        "observations": 89
+        "since": "2025-12-12",
+        "observations": 88
       },
       {
         "state": "-20",
@@ -95,7 +95,7 @@
       {
         "state": "-30",
         "since": "2026-11-15",
-        "observations": 26
+        "observations": 27
       }
     ]
   },
@@ -117,10 +117,10 @@
     "isNew": false
   },
   "dominance": {
-    "latestPct": 54.51,
-    "latestDate": "2026-12-10",
-    "changePp": -5.27,
+    "latestPct": 54.03,
+    "latestDate": "2026-12-11",
+    "changePp": -5.72,
     "overDays": 30,
-    "fromDate": "2026-11-10"
+    "fromDate": "2026-11-11"
   }
 }
