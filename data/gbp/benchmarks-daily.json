@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2026-12-12T21:56:16.433Z",
+  "fetchedAt": "2026-12-13T12:59:15.479Z",
   "keepDays": 460,
   "ethQuoteDivergence": {
-    "days": 3319,
+    "days": 3320,
     "medianPct": 0.179,
-    "p95Pct": 0.711,
+    "p95Pct": 0.71,
     "maxPct": 2.91,
     "maxDate": "2022-09-29",
     "beyond1Pct": 64,
@@ -3868,10 +3868,6 @@
       "sourceSeries": "ETH-GBP",
       "series": [
         {
-          "date": "2025-09-09",
-          "close": 3187.044677734375
-        },
-        {
           "date": "2025-09-10",
           "close": 3213.69287109375
         },
@@ -5705,7 +5701,11 @@
         },
         {
           "date": "2026-12-12",
-          "close": 1138.75
+          "close": 1127.1219482421875
+        },
+        {
+          "date": "2026-12-13",
+          "close": 1142.5699462890625
         }
       ]
     }

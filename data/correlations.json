@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-12T21:56:16.433Z",
-  "asOf": "2026-12-12",
+  "fetchedAt": "2026-12-13T12:59:15.479Z",
+  "asOf": "2026-12-13",
   "windowDays": 90,
   "minObs": 40,
   "regimeThreshold": 0.25,
@@ -23186,10 +23186,6 @@
       "b": "gold",
       "series": [
         {
-          "date": "2017-02-09",
-          "corr": 0.08
-        },
-        {
           "date": "2017-02-10",
           "corr": 0.08
         },
@@ -23251,7 +23247,7 @@
         },
         {
           "date": "2017-03-06",
-          "corr": 0.08
+          "corr": 0.07
         },
         {
           "date": "2017-03-07",
@@ -23259,7 +23255,7 @@
         },
         {
           "date": "2017-03-08",
-          "corr": 0.12
+          "corr": 0.11
         },
         {
           "date": "2017-03-09",
@@ -33081,11 +33077,11 @@
       "regimes": [
         {
           "regime": "neutral",
-          "startDate": "2017-02-09",
-          "confirmedFrom": "2017-02-09",
+          "startDate": "2017-02-10",
+          "confirmedFrom": "2017-02-10",
           "endDate": "2018-09-24",
-          "observations": 408,
-          "days": 593,
+          "observations": 407,
+          "days": 592,
           "meanCorr": 0
         },
         {
@@ -33267,10 +33263,6 @@
       "b": "dxy",
       "series": [
         {
-          "date": "2017-02-09",
-          "corr": -0.07
-        },
-        {
           "date": "2017-02-10",
           "corr": -0.07
         },
@@ -33308,7 +33300,7 @@
         },
         {
           "date": "2017-02-24",
-          "corr": -0.06
+          "corr": -0.05
         },
         {
           "date": "2017-02-27",
@@ -43162,11 +43154,11 @@
       "regimes": [
         {
           "regime": "neutral",
-          "startDate": "2017-02-09",
-          "confirmedFrom": "2017-02-09",
+          "startDate": "2017-02-10",
+          "confirmedFrom": "2017-02-10",
           "endDate": "2019-02-11",
-          "observations": 504,
-          "days": 733,
+          "observations": 503,
+          "days": 732,
           "meanCorr": 0.04
         },
         {
