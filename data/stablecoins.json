@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "defillama",
-  "fetchedAt": "2026-12-17T05:33:39.461Z",
+  "fetchedAt": "2026-12-17T12:46:22.366Z",
   "keepDays": 460,
-  "change30dPct": -2.04,
+  "change30dPct": -2.03,
   "series": [
     {
       "date": "2025-09-14",
@@ -1843,7 +1843,7 @@
     },
     {
       "date": "2026-12-17",
-      "totalUsd": 279771299281
+      "totalUsd": 279795645937
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-17T05:33:39.461Z",
+  "fetchedAt": "2026-12-17T12:46:22.366Z",
   "asOf": "2026-12-08",
   "keepDays": 730,
   "hashRate": {
@@ -8752,10 +8752,10 @@
   "fees": {
     "source": "mempool.space",
     "tiers": {
-      "fastestFee": 1,
-      "halfHourFee": 1,
-      "hourFee": 1,
-      "economyFee": 1,
+      "fastestFee": 5,
+      "halfHourFee": 4,
+      "hourFee": 3,
+      "economyFee": 2,
       "minimumFee": 1
     }
   }
