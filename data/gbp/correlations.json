@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "currency": "gbp",
-  "fetchedAt": "2026-12-16T23:56:11.709Z",
-  "asOf": "2026-12-16",
+  "fetchedAt": "2026-12-17T05:33:39.461Z",
+  "asOf": "2026-12-17",
   "windowDays": 90,
   "minObs": 40,
   "regimeThreshold": 0.25,
@@ -13141,16 +13141,12 @@
       "b": "sp500",
       "series": [
         {
-          "date": "2017-02-15",
-          "corr": 0.05
-        },
-        {
           "date": "2017-02-16",
-          "corr": 0.05
+          "corr": 0.04
         },
         {
           "date": "2017-02-17",
-          "corr": 0.06
+          "corr": 0.05
         },
         {
           "date": "2017-02-21",
@@ -13158,11 +13154,11 @@
         },
         {
           "date": "2017-02-22",
-          "corr": 0.08
+          "corr": 0.07
         },
         {
           "date": "2017-02-23",
-          "corr": 0.07
+          "corr": 0.06
         },
         {
           "date": "2017-02-24",
@@ -13186,7 +13182,7 @@
         },
         {
           "date": "2017-03-03",
-          "corr": 0.11
+          "corr": 0.1
         },
         {
           "date": "2017-03-06",
@@ -23012,11 +23008,11 @@
       "regimes": [
         {
           "regime": "neutral",
-          "startDate": "2017-02-15",
-          "confirmedFrom": "2017-02-15",
+          "startDate": "2017-02-16",
+          "confirmedFrom": "2017-02-16",
           "endDate": "2017-08-14",
-          "observations": 125,
-          "days": 181,
+          "observations": 124,
+          "days": 180,
           "meanCorr": 0.06
         },
         {
@@ -23216,16 +23212,12 @@
       "b": "gold",
       "series": [
         {
-          "date": "2017-02-15",
-          "corr": 0.17
-        },
-        {
           "date": "2017-02-16",
           "corr": 0.16
         },
         {
           "date": "2017-02-17",
-          "corr": 0.17
+          "corr": 0.16
         },
         {
           "date": "2017-02-21",
@@ -23237,11 +23229,11 @@
         },
         {
           "date": "2017-02-23",
-          "corr": 0.18
+          "corr": 0.17
         },
         {
           "date": "2017-02-24",
-          "corr": 0.18
+          "corr": 0.17
         },
         {
           "date": "2017-02-27",
@@ -23301,7 +23293,7 @@
         },
         {
           "date": "2017-03-17",
-          "corr": 0.11
+          "corr": 0.1
         },
         {
           "date": "2017-03-20",
@@ -33095,11 +33087,11 @@
       "regimes": [
         {
           "regime": "neutral",
-          "startDate": "2017-02-15",
-          "confirmedFrom": "2017-02-15",
+          "startDate": "2017-02-16",
+          "confirmedFrom": "2017-02-16",
           "endDate": "2019-02-11",
-          "observations": 499,
-          "days": 727,
+          "observations": 498,
+          "days": 726,
           "meanCorr": 0.02
         },
         {
@@ -33263,10 +33255,6 @@
       "b": "dxy",
       "series": [
         {
-          "date": "2017-02-15",
-          "corr": -0.02
-        },
-        {
           "date": "2017-02-16",
           "corr": -0.03
         },
@@ -33340,7 +33328,7 @@
         },
         {
           "date": "2017-03-15",
-          "corr": 0.05
+          "corr": 0.04
         },
         {
           "date": "2017-03-16",
@@ -43142,11 +43130,11 @@
       "regimes": [
         {
           "regime": "neutral",
-          "startDate": "2017-02-15",
-          "confirmedFrom": "2017-02-15",
+          "startDate": "2017-02-16",
+          "confirmedFrom": "2017-02-16",
           "endDate": "2017-11-08",
-          "observations": 186,
-          "days": 267,
+          "observations": 185,
+          "days": 266,
           "meanCorr": 0.05
         },
         {
@@ -44323,10 +44311,6 @@
       "b": "gold",
       "series": [
         {
-          "date": "2025-12-17",
-          "corr": 0.13
-        },
-        {
           "date": "2025-12-18",
           "corr": 0.13
         },
@@ -45323,8 +45307,8 @@
           "corr": 0.26
         },
         {
-          "date": "2026-12-16",
-          "corr": 0.26
+          "date": "2026-12-17",
+          "corr": 0.24
         }
       ],
       "regimes": [
@@ -45341,9 +45325,9 @@
           "regime": "positive",
           "startDate": "2026-06-05",
           "confirmedFrom": "2026-06-05",
-          "endDate": "2026-12-16",
+          "endDate": "2026-12-17",
           "observations": 135,
-          "days": 195,
+          "days": 196,
           "meanCorr": 0.4
         }
       ]
@@ -45353,10 +45337,6 @@
       "a": "eth",
       "b": "dxy",
       "series": [
-        {
-          "date": "2025-12-17",
-          "corr": 0.03
-        },
         {
           "date": "2025-12-18",
           "corr": 0.03
@@ -46354,8 +46334,8 @@
           "corr": 0.02
         },
         {
-          "date": "2026-12-16",
-          "corr": 0.02
+          "date": "2026-12-17",
+          "corr": 0.07
         }
       ],
       "regimes": [
@@ -46381,10 +46361,10 @@
           "regime": "neutral",
           "startDate": "2026-11-17",
           "confirmedFrom": "2026-11-17",
-          "endDate": "2026-12-16",
+          "endDate": "2026-12-17",
           "observations": 21,
-          "days": 30,
-          "meanCorr": 0.01
+          "days": 31,
+          "meanCorr": 0.02
         }
       ]
     },
@@ -46393,10 +46373,6 @@
       "a": "sp500",
       "b": "gold",
       "series": [
-        {
-          "date": "2025-12-16",
-          "corr": 0.16
-        },
         {
           "date": "2025-12-17",
           "corr": 0.16
@@ -47396,6 +47372,10 @@
         {
           "date": "2026-12-15",
           "corr": 0.52
+        },
+        {
+          "date": "2026-12-16",
+          "corr": 0.47
         }
       ],
       "regimes": [
@@ -47412,9 +47392,9 @@
           "regime": "positive",
           "startDate": "2026-05-26",
           "confirmedFrom": "2026-05-26",
-          "endDate": "2026-12-15",
-          "observations": 142,
-          "days": 204,
+          "endDate": "2026-12-16",
+          "observations": 143,
+          "days": 205,
           "meanCorr": 0.39
         }
       ]
@@ -47424,10 +47404,6 @@
       "a": "sp500",
       "b": "dxy",
       "series": [
-        {
-          "date": "2025-12-16",
-          "corr": 0.24
-        },
         {
           "date": "2025-12-17",
           "corr": 0.22
@@ -48427,6 +48403,10 @@
         {
           "date": "2026-12-15",
           "corr": 0.11
+        },
+        {
+          "date": "2026-12-16",
+          "corr": 0.17
         }
       ],
       "regimes": [
@@ -48470,9 +48450,9 @@
           "regime": "neutral",
           "startDate": "2026-07-29",
           "confirmedFrom": "2026-07-29",
-          "endDate": "2026-12-15",
-          "observations": 98,
-          "days": 140,
+          "endDate": "2026-12-16",
+          "observations": 99,
+          "days": 141,
           "meanCorr": -0.1
         }
       ]
@@ -48482,10 +48462,6 @@
       "a": "gold",
       "b": "dxy",
       "series": [
-        {
-          "date": "2025-12-17",
-          "corr": -0.12
-        },
         {
           "date": "2025-12-18",
           "corr": -0.13
@@ -49484,7 +49460,11 @@
         },
         {
           "date": "2026-12-16",
-          "corr": -0.07
+          "corr": -0.1
+        },
+        {
+          "date": "2026-12-17",
+          "corr": -0.1
         }
       ],
       "regimes": [
@@ -49528,10 +49508,10 @@
           "regime": "neutral",
           "startDate": "2026-11-23",
           "confirmedFrom": "2026-11-23",
-          "endDate": "2026-12-16",
-          "observations": 17,
-          "days": 24,
-          "meanCorr": -0.04
+          "endDate": "2026-12-17",
+          "observations": 18,
+          "days": 25,
+          "meanCorr": -0.05
         }
       ]
     }
