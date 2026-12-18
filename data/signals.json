@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currency": "usd",
-  "fetchedAt": "2026-12-18T12:25:04.861Z",
+  "fetchedAt": "2026-12-18T21:48:55.082Z",
   "asOf": "2026-12-18",
   "thresholds": {
     "volWindowDays": 90,
@@ -117,9 +117,9 @@
     "isNew": false
   },
   "dominance": {
-    "latestPct": 53.8,
+    "latestPct": 53.08,
     "latestDate": "2026-12-18",
-    "changePp": -4.45,
+    "changePp": -5.17,
     "overDays": 30,
     "fromDate": "2026-11-18"
   }

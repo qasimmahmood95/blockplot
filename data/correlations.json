@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-18T12:25:04.861Z",
+  "fetchedAt": "2026-12-18T21:48:55.082Z",
   "asOf": "2026-12-18",
   "windowDays": 90,
   "minObs": 40,
@@ -43261,10 +43261,6 @@
       "b": "sp500",
       "series": [
         {
-          "date": "2025-12-17",
-          "corr": 0.65
-        },
-        {
           "date": "2025-12-18",
           "corr": 0.65
         },
@@ -44263,6 +44259,10 @@
         {
           "date": "2026-12-16",
           "corr": 0.57
+        },
+        {
+          "date": "2026-12-17",
+          "corr": 0.61
         }
       ],
       "regimes": [
@@ -44270,9 +44270,9 @@
           "regime": "positive",
           "startDate": "2024-06-06",
           "confirmedFrom": "2024-06-06",
-          "endDate": "2026-12-16",
-          "observations": 635,
-          "days": 924,
+          "endDate": "2026-12-17",
+          "observations": 636,
+          "days": 925,
           "meanCorr": 0.48
         }
       ]
@@ -45284,7 +45284,7 @@
         },
         {
           "date": "2026-12-18",
-          "corr": 0.34
+          "corr": 0.32
         }
       ],
       "regimes": [
@@ -46315,7 +46315,7 @@
         },
         {
           "date": "2026-12-18",
-          "corr": -0.12
+          "corr": -0.09
         }
       ],
       "regimes": [
@@ -46371,10 +46371,6 @@
       "a": "sp500",
       "b": "gold",
       "series": [
-        {
-          "date": "2025-12-17",
-          "corr": 0.22
-        },
         {
           "date": "2025-12-18",
           "corr": 0.21
@@ -47374,6 +47370,10 @@
         {
           "date": "2026-12-16",
           "corr": 0.47
+        },
+        {
+          "date": "2026-12-17",
+          "corr": 0.5
         }
       ],
       "regimes": [
@@ -47390,9 +47390,9 @@
           "regime": "positive",
           "startDate": "2026-04-20",
           "confirmedFrom": "2026-04-20",
-          "endDate": "2026-12-16",
-          "observations": 168,
-          "days": 241,
+          "endDate": "2026-12-17",
+          "observations": 169,
+          "days": 242,
           "meanCorr": 0.43
         }
       ]
@@ -47402,10 +47402,6 @@
       "a": "sp500",
       "b": "dxy",
       "series": [
-        {
-          "date": "2025-12-17",
-          "corr": 0.02
-        },
         {
           "date": "2025-12-18",
           "corr": 0.01
@@ -48405,6 +48401,10 @@
         {
           "date": "2026-12-16",
           "corr": 0.04
+        },
+        {
+          "date": "2026-12-17",
+          "corr": -0.03
         }
       ],
       "regimes": [
@@ -48430,9 +48430,9 @@
           "regime": "neutral",
           "startDate": "2026-10-28",
           "confirmedFrom": "2026-10-28",
-          "endDate": "2026-12-16",
-          "observations": 35,
-          "days": 50,
+          "endDate": "2026-12-17",
+          "observations": 36,
+          "days": 51,
           "meanCorr": -0.08
         }
       ]
@@ -49444,7 +49444,7 @@
         },
         {
           "date": "2026-12-18",
-          "corr": -0.24
+          "corr": -0.25
         }
       ],
       "regimes": [
