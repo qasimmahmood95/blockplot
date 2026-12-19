@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2026-12-18T21:48:55.082Z",
-  "asOf": "2026-12-18",
+  "fetchedAt": "2026-12-19T16:52:37.690Z",
+  "asOf": "2026-12-19",
   "thresholds": {
     "volWindowDays": 90,
     "volLowPct": 35,
@@ -17,7 +17,7 @@
   },
   "rawSpans": {
     "vol": 5,
-    "drawdown": 49
+    "drawdown": 50
   },
   "vol": {
     "state": "normal",
@@ -27,13 +27,13 @@
     "history": [
       {
         "state": "normal",
-        "since": "2025-12-19",
-        "observations": 211
+        "since": "2025-12-20",
+        "observations": 209
       },
       {
         "state": "low",
-        "since": "2026-07-18",
-        "observations": 33
+        "since": "2026-07-17",
+        "observations": 34
       },
       {
         "state": "normal",
@@ -45,17 +45,13 @@
   "drawdown": {
     "state": "-30",
     "since": "2026-11-15",
-    "observations": 34,
-    "pending": {
-      "state": "-50",
-      "since": "2026-12-15",
-      "observations": 4
-    },
+    "observations": 35,
+    "pending": null,
     "history": [
       {
         "state": "0",
-        "since": "2025-12-19",
-        "observations": 61
+        "since": "2025-12-20",
+        "observations": 60
       },
       {
         "state": "-30",
@@ -65,12 +61,12 @@
       {
         "state": "-20",
         "since": "2026-03-10",
-        "observations": 54
+        "observations": 53
       },
       {
         "state": "-10",
-        "since": "2026-05-03",
-        "observations": 15
+        "since": "2026-05-02",
+        "observations": 16
       },
       {
         "state": "-20",
@@ -90,7 +86,7 @@
       {
         "state": "-30",
         "since": "2026-11-15",
-        "observations": 34
+        "observations": 35
       }
     ]
   },
@@ -112,10 +108,10 @@
     "isNew": false
   },
   "dominance": {
-    "latestPct": 53.08,
-    "latestDate": "2026-12-18",
-    "changePp": -5.17,
+    "latestPct": 53.45,
+    "latestDate": "2026-12-19",
+    "changePp": -4.57,
     "overDays": 30,
-    "fromDate": "2026-11-18"
+    "fromDate": "2026-11-19"
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-18T21:48:55.082Z",
-  "asOf": "2026-12-18",
+  "fetchedAt": "2026-12-19T16:52:37.690Z",
+  "asOf": "2026-12-19",
   "windowDays": 90,
   "minObs": 40,
   "regimeThreshold": 0.25,
@@ -45284,7 +45284,7 @@
         },
         {
           "date": "2026-12-18",
-          "corr": 0.32
+          "corr": 0.31
         }
       ],
       "regimes": [
@@ -46315,7 +46315,7 @@
         },
         {
           "date": "2026-12-18",
-          "corr": -0.09
+          "corr": -0.1
         }
       ],
       "regimes": [
@@ -49444,7 +49444,7 @@
         },
         {
           "date": "2026-12-18",
-          "corr": -0.25
+          "corr": -0.24
         }
       ],
       "regimes": [
