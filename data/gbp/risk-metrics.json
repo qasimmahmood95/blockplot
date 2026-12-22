@@ -1,18 +1,14 @@
 {
   "schemaVersion": 2,
   "currency": "gbp",
-  "fetchedAt": "2026-12-22T00:19:48.261Z",
+  "fetchedAt": "2026-12-22T13:48:31.652Z",
   "asOf": "2026-12-22",
-  "windowDays": 366,
+  "windowDays": 365,
   "rollingVolSource": "blockchain.info",
   "rollingVol": [
     {
       "windowDays": 30,
       "series": [
-        {
-          "date": "2025-12-22",
-          "volPct": 39.92
-        },
         {
           "date": "2025-12-23",
           "volPct": 39.95
@@ -1427,10 +1423,6 @@
       "windowDays": 90,
       "series": [
         {
-          "date": "2025-12-22",
-          "volPct": 42.8
-        },
-        {
           "date": "2025-12-23",
           "volPct": 42.81
         },
@@ -2843,10 +2835,6 @@
     {
       "windowDays": 365,
       "series": [
-        {
-          "date": "2025-12-22",
-          "volPct": 42.25
-        },
         {
           "date": "2025-12-23",
           "volPct": 42.2
@@ -4264,48 +4252,44 @@
     "troughDate": "2026-12-06",
     "series": [
       {
-        "date": "2025-12-22",
+        "date": "2025-12-23",
         "drawdownPct": 0
       },
       {
-        "date": "2025-12-23",
-        "drawdownPct": -0.7
-      },
-      {
         "date": "2025-12-24",
-        "drawdownPct": -1.82
+        "drawdownPct": -1.13
       },
       {
         "date": "2025-12-25",
-        "drawdownPct": -1.72
+        "drawdownPct": -1.03
       },
       {
         "date": "2025-12-26",
-        "drawdownPct": -2.08
+        "drawdownPct": -1.39
       },
       {
         "date": "2025-12-27",
-        "drawdownPct": -1.96
-      },
-      {
-        "date": "2025-12-28",
-        "drawdownPct": -1.34
-      },
-      {
-        "date": "2025-12-29",
         "drawdownPct": -1.27
       },
       {
+        "date": "2025-12-28",
+        "drawdownPct": -0.65
+      },
+      {
+        "date": "2025-12-29",
+        "drawdownPct": -0.57
+      },
+      {
         "date": "2025-12-30",
-        "drawdownPct": -2.15
+        "drawdownPct": -1.46
       },
       {
         "date": "2025-12-31",
-        "drawdownPct": -0.58
+        "drawdownPct": 0
       },
       {
         "date": "2026-01-01",
-        "drawdownPct": -1.46
+        "drawdownPct": -0.89
       },
       {
         "date": "2026-01-02",
@@ -5725,7 +5709,7 @@
       },
       {
         "date": "2026-12-22",
-        "drawdownPct": -51.34
+        "drawdownPct": -51.27
       }
     ]
   },
@@ -5733,23 +5717,23 @@
     {
       "asset": "btc",
       "periodsPerYear": 365,
-      "observations": 366,
-      "firstDate": "2025-12-22",
+      "observations": 365,
+      "firstDate": "2025-12-23",
       "lastDate": "2026-12-22",
-      "totalReturnPct": -46.69,
-      "annualizedVolPct": 48.66,
-      "sharpe": -1.29,
-      "sortino": -1.66,
+      "totalReturnPct": -46.24,
+      "annualizedVolPct": 48.71,
+      "sharpe": -1.28,
+      "sortino": -1.64,
       "maxDrawdownPct": -54.03
     },
     {
       "asset": "eth",
       "periodsPerYear": 365,
       "observations": 365,
-      "firstDate": "2025-12-22",
+      "firstDate": "2025-12-23",
       "lastDate": "2026-12-22",
-      "totalReturnPct": -48,
-      "annualizedVolPct": 60,
+      "totalReturnPct": -47.85,
+      "annualizedVolPct": 59.99,
       "sharpe": -1.09,
       "sortino": -1.47,
       "maxDrawdownPct": -59.05
@@ -5757,25 +5741,25 @@
     {
       "asset": "sp500",
       "periodsPerYear": 252,
-      "observations": 250,
-      "firstDate": "2025-12-22",
+      "observations": 249,
+      "firstDate": "2025-12-23",
       "lastDate": "2026-12-18",
-      "totalReturnPct": 11.45,
-      "annualizedVolPct": 15.81,
-      "sharpe": 0.69,
-      "sortino": 1,
+      "totalReturnPct": 11.5,
+      "annualizedVolPct": 15.84,
+      "sharpe": 0.7,
+      "sortino": 1.01,
       "maxDrawdownPct": -10.9
     },
     {
       "asset": "gold",
       "periodsPerYear": 252,
       "observations": 251,
-      "firstDate": "2025-12-22",
+      "firstDate": "2025-12-23",
       "lastDate": "2026-12-22",
-      "totalReturnPct": -14.25,
-      "annualizedVolPct": 28.27,
-      "sharpe": -0.55,
-      "sortino": -0.71,
+      "totalReturnPct": -15.79,
+      "annualizedVolPct": 28.29,
+      "sharpe": -0.61,
+      "sortino": -0.79,
       "maxDrawdownPct": -32.5
     }
   ]
