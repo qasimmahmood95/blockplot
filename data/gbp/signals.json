@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2026-12-22T13:48:31.652Z",
+  "fetchedAt": "2026-12-22T22:55:03.383Z",
   "asOf": "2026-12-22",
   "thresholds": {
     "volWindowDays": 90,
@@ -17,7 +17,7 @@
   },
   "rawSpans": {
     "vol": 5,
-    "drawdown": 51
+    "drawdown": 50
   },
   "vol": {
     "state": "normal",
@@ -46,11 +46,7 @@
     "state": "-30",
     "since": "2026-11-15",
     "observations": 38,
-    "pending": {
-      "state": "-50",
-      "since": "2026-12-22",
-      "observations": 1
-    },
+    "pending": null,
     "history": [
       {
         "state": "0",
@@ -112,9 +108,9 @@
     "isNew": false
   },
   "dominance": {
-    "latestPct": 54.17,
+    "latestPct": 54.15,
     "latestDate": "2026-12-22",
-    "changePp": -4.56,
+    "changePp": -4.58,
     "overDays": 30,
     "fromDate": "2026-11-22"
   }

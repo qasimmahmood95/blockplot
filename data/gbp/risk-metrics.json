@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "currency": "gbp",
-  "fetchedAt": "2026-12-22T13:48:31.652Z",
+  "fetchedAt": "2026-12-22T22:55:03.383Z",
   "asOf": "2026-12-22",
   "windowDays": 365,
   "rollingVolSource": "blockchain.info",
@@ -5709,7 +5709,7 @@
       },
       {
         "date": "2026-12-22",
-        "drawdownPct": -51.27
+        "drawdownPct": -47.35
       }
     ]
   },
@@ -5720,10 +5720,10 @@
       "observations": 365,
       "firstDate": "2025-12-23",
       "lastDate": "2026-12-22",
-      "totalReturnPct": -46.24,
-      "annualizedVolPct": 48.71,
-      "sharpe": -1.28,
-      "sortino": -1.64,
+      "totalReturnPct": -41.91,
+      "annualizedVolPct": 48.88,
+      "sharpe": -1.11,
+      "sortino": -1.44,
       "maxDrawdownPct": -54.03
     },
     {
@@ -5732,22 +5732,22 @@
       "observations": 365,
       "firstDate": "2025-12-23",
       "lastDate": "2026-12-22",
-      "totalReturnPct": -47.85,
-      "annualizedVolPct": 59.99,
-      "sharpe": -1.09,
-      "sortino": -1.47,
+      "totalReturnPct": -44.32,
+      "annualizedVolPct": 60.18,
+      "sharpe": -0.98,
+      "sortino": -1.32,
       "maxDrawdownPct": -59.05
     },
     {
       "asset": "sp500",
       "periodsPerYear": 252,
-      "observations": 249,
+      "observations": 250,
       "firstDate": "2025-12-23",
-      "lastDate": "2026-12-18",
-      "totalReturnPct": 11.5,
-      "annualizedVolPct": 15.84,
-      "sharpe": 0.7,
-      "sortino": 1.01,
+      "lastDate": "2026-12-21",
+      "totalReturnPct": 12.31,
+      "annualizedVolPct": 15.82,
+      "sharpe": 0.74,
+      "sortino": 1.07,
       "maxDrawdownPct": -10.9
     },
     {
@@ -5756,10 +5756,10 @@
       "observations": 251,
       "firstDate": "2025-12-23",
       "lastDate": "2026-12-22",
-      "totalReturnPct": -15.79,
-      "annualizedVolPct": 28.29,
-      "sharpe": -0.61,
-      "sortino": -0.79,
+      "totalReturnPct": -15.26,
+      "annualizedVolPct": 28.28,
+      "sharpe": -0.59,
+      "sortino": -0.76,
       "maxDrawdownPct": -32.5
     }
   ]
