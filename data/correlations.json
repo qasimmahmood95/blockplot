@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-23T05:42:06.741Z",
+  "fetchedAt": "2026-12-23T13:30:45.403Z",
   "asOf": "2026-12-23",
   "windowDays": 90,
   "minObs": 40,
@@ -43213,10 +43213,6 @@
       "b": "sp500",
       "series": [
         {
-          "date": "2025-12-22",
-          "corr": 0.68
-        },
-        {
           "date": "2025-12-23",
           "corr": 0.68
         },
@@ -44215,6 +44211,10 @@
         {
           "date": "2026-12-21",
           "corr": 0.61
+        },
+        {
+          "date": "2026-12-22",
+          "corr": 0.59
         }
       ],
       "regimes": [
@@ -44222,9 +44222,9 @@
           "regime": "positive",
           "startDate": "2024-06-06",
           "confirmedFrom": "2024-06-06",
-          "endDate": "2026-12-21",
-          "observations": 638,
-          "days": 929,
+          "endDate": "2026-12-22",
+          "observations": 639,
+          "days": 930,
           "meanCorr": 0.48
         }
       ]
@@ -45231,8 +45231,12 @@
           "corr": 0.34
         },
         {
+          "date": "2026-12-22",
+          "corr": 0.32
+        },
+        {
           "date": "2026-12-23",
-          "corr": 0.33
+          "corr": 0.32
         }
       ],
       "regimes": [
@@ -45250,7 +45254,7 @@
           "startDate": "2026-06-05",
           "confirmedFrom": "2026-06-05",
           "endDate": "2026-12-23",
-          "observations": 139,
+          "observations": 140,
           "days": 202,
           "meanCorr": 0.42
         }
