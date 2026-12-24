@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currency": "usd",
-  "fetchedAt": "2026-12-24T05:45:10.595Z",
+  "fetchedAt": "2026-12-24T13:38:35.862Z",
   "asOf": "2026-12-24",
   "thresholds": {
     "volWindowDays": 90,
@@ -17,7 +17,7 @@
   },
   "rawSpans": {
     "vol": 9,
-    "drawdown": 51
+    "drawdown": 52
   },
   "vol": {
     "state": "normal",
@@ -56,7 +56,11 @@
     "state": "-50",
     "since": "2026-12-11",
     "observations": 14,
-    "pending": null,
+    "pending": {
+      "state": "-30",
+      "since": "2026-12-24",
+      "observations": 1
+    },
     "history": [
       {
         "state": "0",
@@ -118,9 +122,9 @@
     "isNew": false
   },
   "dominance": {
-    "latestPct": 53.85,
+    "latestPct": 54.15,
     "latestDate": "2026-12-24",
-    "changePp": -4.68,
+    "changePp": -4.38,
     "overDays": 30,
     "fromDate": "2026-11-24"
   }

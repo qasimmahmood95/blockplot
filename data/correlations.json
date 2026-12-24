@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-24T05:45:10.595Z",
+  "fetchedAt": "2026-12-24T13:38:35.862Z",
   "asOf": "2026-12-24",
   "windowDays": 90,
   "minObs": 40,
@@ -43201,10 +43201,6 @@
       "b": "sp500",
       "series": [
         {
-          "date": "2025-12-23",
-          "corr": 0.68
-        },
-        {
           "date": "2025-12-24",
           "corr": 0.68
         },
@@ -44203,6 +44199,10 @@
         {
           "date": "2026-12-22",
           "corr": 0.59
+        },
+        {
+          "date": "2026-12-23",
+          "corr": 0.59
         }
       ],
       "regimes": [
@@ -44210,9 +44210,9 @@
           "regime": "positive",
           "startDate": "2024-06-06",
           "confirmedFrom": "2024-06-06",
-          "endDate": "2026-12-22",
-          "observations": 639,
-          "days": 930,
+          "endDate": "2026-12-23",
+          "observations": 640,
+          "days": 931,
           "meanCorr": 0.48
         }
       ]
@@ -45219,8 +45219,12 @@
           "corr": 0.32
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-23",
           "corr": 0.32
+        },
+        {
+          "date": "2026-12-24",
+          "corr": 0.33
         }
       ],
       "regimes": [
@@ -45238,7 +45242,7 @@
           "startDate": "2026-06-05",
           "confirmedFrom": "2026-06-05",
           "endDate": "2026-12-24",
-          "observations": 140,
+          "observations": 141,
           "days": 203,
           "meanCorr": 0.42
         }
@@ -46246,8 +46250,12 @@
           "corr": -0.11
         },
         {
+          "date": "2026-12-23",
+          "corr": -0.12
+        },
+        {
           "date": "2026-12-24",
-          "corr": -0.11
+          "corr": -0.12
         }
       ],
       "regimes": [
@@ -46292,9 +46300,9 @@
           "startDate": "2026-11-17",
           "confirmedFrom": "2026-11-17",
           "endDate": "2026-12-24",
-          "observations": 26,
+          "observations": 27,
           "days": 38,
-          "meanCorr": -0.08
+          "meanCorr": -0.09
         }
       ]
     },
