@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "currency": "gbp",
-  "fetchedAt": "2026-12-24T22:41:20.340Z",
-  "asOf": "2026-12-24",
+  "fetchedAt": "2026-12-25T05:35:14.090Z",
+  "asOf": "2026-12-25",
   "windowDays": 90,
   "minObs": 40,
   "regimeThreshold": 0.25,
@@ -44251,6 +44251,10 @@
       "b": "gold",
       "series": [
         {
+          "date": "2025-12-24",
+          "corr": 0.17
+        },
+        {
           "date": "2025-12-26",
           "corr": 0.16
         },
@@ -45249,10 +45253,6 @@
         {
           "date": "2026-12-23",
           "corr": 0.26
-        },
-        {
-          "date": "2026-12-24",
-          "corr": 0.27
         }
       ],
       "regimes": [
@@ -45269,9 +45269,9 @@
           "regime": "positive",
           "startDate": "2026-06-05",
           "confirmedFrom": "2026-06-05",
-          "endDate": "2026-12-24",
-          "observations": 141,
-          "days": 203,
+          "endDate": "2026-12-23",
+          "observations": 140,
+          "days": 202,
           "meanCorr": 0.39
         }
       ]
@@ -45281,6 +45281,10 @@
       "a": "eth",
       "b": "dxy",
       "series": [
+        {
+          "date": "2025-12-24",
+          "corr": 0.07
+        },
         {
           "date": "2025-12-26",
           "corr": 0.1
@@ -46280,10 +46284,6 @@
         {
           "date": "2026-12-23",
           "corr": -0.02
-        },
-        {
-          "date": "2026-12-24",
-          "corr": -0.03
         }
       ],
       "regimes": [
@@ -46309,9 +46309,9 @@
           "regime": "neutral",
           "startDate": "2026-11-17",
           "confirmedFrom": "2026-11-17",
-          "endDate": "2026-12-24",
-          "observations": 27,
-          "days": 38,
+          "endDate": "2026-12-23",
+          "observations": 26,
+          "days": 37,
           "meanCorr": 0.01
         }
       ]
