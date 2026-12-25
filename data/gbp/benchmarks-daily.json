@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2026-12-25T05:35:14.090Z",
+  "fetchedAt": "2026-12-25T13:29:10.803Z",
   "keepDays": 460,
   "ethQuoteDivergence": {
-    "days": 3331,
+    "days": 3332,
     "medianPct": 0.179,
     "p95Pct": 0.71,
     "maxPct": 2.91,
@@ -5684,8 +5684,12 @@
           "close": 1195.358154296875
         },
         {
+          "date": "2026-12-24",
+          "close": 1218.3426513671875
+        },
+        {
           "date": "2026-12-25",
-          "close": 1231
+          "close": 1239.31005859375
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currency": "usd",
-  "fetchedAt": "2026-12-25T05:35:14.090Z",
+  "fetchedAt": "2026-12-25T13:29:10.803Z",
   "dailyDays": 730,
   "olderResolution": "weekly-last",
   "series": [
@@ -21394,8 +21394,12 @@
           "close": 1524.11
         },
         {
+          "date": "2026-12-24",
+          "close": 1560
+        },
+        {
           "date": "2026-12-25",
-          "close": 1573.61
+          "close": 1585.3
         }
       ]
     }
