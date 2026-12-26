@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": "coingecko",
   "currency": "usd",
-  "fetchedAt": "2026-12-26T05:30:58.225Z",
+  "fetchedAt": "2026-12-26T12:46:55.840Z",
   "rangeDays": "365",
   "stats": {
     "latestDate": "2026-12-26",
-    "latestPrice": 48944.59165012584,
-    "change7dPct": 7.06,
-    "change30dPct": -18.93,
+    "latestPrice": 49218.29987143831,
+    "change7dPct": 7.66,
+    "change30dPct": -18.48,
     "rangeHigh": 96898.76071081961,
     "rangeHighDate": "2026-01-15"
   },
@@ -1471,7 +1471,7 @@
     },
     {
       "date": "2026-12-26",
-      "price": 48944.59165012584
+      "price": 49218.29987143831
     }
   ]
 }
