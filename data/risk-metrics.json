@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-27T12:58:34.576Z",
+  "fetchedAt": "2026-12-27T22:02:16.877Z",
   "asOf": "2026-12-27",
   "windowDays": 365,
   "rollingVolSource": "blockchain.info",
@@ -5649,7 +5649,7 @@
       },
       {
         "date": "2026-12-27",
-        "drawdownPct": -48.63
+        "drawdownPct": -48.79
       }
     ]
   },
@@ -5660,10 +5660,10 @@
       "observations": 365,
       "firstDate": "2025-12-28",
       "lastDate": "2026-12-27",
-      "totalReturnPct": -43.34,
+      "totalReturnPct": -43.51,
       "annualizedVolPct": 50.09,
       "sharpe": -1.14,
-      "sortino": -1.48,
+      "sortino": -1.49,
       "maxDrawdownPct": -55.58
     },
     {
@@ -5672,10 +5672,10 @@
       "observations": 365,
       "firstDate": "2025-12-28",
       "lastDate": "2026-12-27",
-      "totalReturnPct": -46.02,
-      "annualizedVolPct": 62.14,
-      "sharpe": -0.99,
-      "sortino": -1.35,
+      "totalReturnPct": -46.28,
+      "annualizedVolPct": 62.13,
+      "sharpe": -1,
+      "sortino": -1.36,
       "maxDrawdownPct": -60.42
     },
     {
