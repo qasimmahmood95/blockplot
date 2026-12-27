@@ -2,21 +2,17 @@
   "schemaVersion": 1,
   "source": "coingecko",
   "currency": "gbp",
-  "fetchedAt": "2026-12-26T21:38:13.223Z",
+  "fetchedAt": "2026-12-27T05:19:46.551Z",
   "rangeDays": "365",
   "stats": {
-    "latestDate": "2026-12-26",
-    "latestPrice": 38406.94880302733,
-    "change7dPct": 7.5,
-    "change30dPct": -16.64,
+    "latestDate": "2026-12-27",
+    "latestPrice": 38423.25618601589,
+    "change7dPct": 4.51,
+    "change30dPct": -16.68,
     "rangeHigh": 72307.11194001911,
     "rangeHighDate": "2026-01-15"
   },
   "series": [
-    {
-      "date": "2025-12-27",
-      "price": 64707.266736115445
-    },
     {
       "date": "2025-12-28",
       "price": 65114.87292640361
@@ -1471,7 +1467,11 @@
     },
     {
       "date": "2026-12-26",
-      "price": 38406.94880302733
+      "price": 39030.04569587545
+    },
+    {
+      "date": "2026-12-27",
+      "price": 38423.25618601589
     }
   ]
 }
