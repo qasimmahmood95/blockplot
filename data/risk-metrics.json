@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "currency": "usd",
-  "fetchedAt": "2026-12-29T01:42:08.213Z",
+  "fetchedAt": "2026-12-29T14:51:36.119Z",
   "asOf": "2026-12-29",
   "windowDays": 365,
   "rollingVolSource": "blockchain.info",
@@ -5625,7 +5625,7 @@
       },
       {
         "date": "2026-12-29",
-        "drawdownPct": -49.44
+        "drawdownPct": -50.22
       }
     ]
   },
@@ -5636,22 +5636,22 @@
       "observations": 365,
       "firstDate": "2025-12-30",
       "lastDate": "2026-12-29",
-      "totalReturnPct": -43.79,
-      "annualizedVolPct": 50.1,
-      "sharpe": -1.15,
-      "sortino": -1.5,
+      "totalReturnPct": -44.65,
+      "annualizedVolPct": 50.13,
+      "sharpe": -1.18,
+      "sortino": -1.54,
       "maxDrawdownPct": -55.58
     },
     {
       "asset": "eth",
       "periodsPerYear": 365,
-      "observations": 364,
+      "observations": 365,
       "firstDate": "2025-12-30",
       "lastDate": "2026-12-29",
-      "totalReturnPct": -47.05,
-      "annualizedVolPct": 62.2,
-      "sharpe": -1.03,
-      "sortino": -1.39,
+      "totalReturnPct": -47.8,
+      "annualizedVolPct": 62.13,
+      "sharpe": -1.05,
+      "sortino": -1.42,
       "maxDrawdownPct": -60.42
     },
     {
@@ -5669,13 +5669,13 @@
     {
       "asset": "gold",
       "periodsPerYear": 252,
-      "observations": 250,
+      "observations": 251,
       "firstDate": "2025-12-30",
       "lastDate": "2026-12-29",
-      "totalReturnPct": -17.31,
-      "annualizedVolPct": 29.35,
-      "sharpe": -0.66,
-      "sortino": -0.85,
+      "totalReturnPct": -18.19,
+      "annualizedVolPct": 29.31,
+      "sharpe": -0.69,
+      "sortino": -0.9,
       "maxDrawdownPct": -33.9
     }
   ]
