@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2027-01-01T19:42:02.692Z",
+  "fetchedAt": "2027-01-02T05:45:19.827Z",
   "dailyDays": 730,
   "olderResolution": "weekly-last",
   "series": [
@@ -18482,10 +18482,6 @@
           "close": 2662.91
         },
         {
-          "date": "2025-01-01",
-          "close": 2678.56
-        },
-        {
           "date": "2025-01-02",
           "close": 2787.92
         },
@@ -21402,8 +21398,8 @@
           "close": 1260.69
         },
         {
-          "date": "2027-01-01",
-          "close": 1272.95
+          "date": "2027-01-02",
+          "close": 1203.94
         }
       ]
     }
