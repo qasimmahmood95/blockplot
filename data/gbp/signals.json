@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currency": "gbp",
-  "fetchedAt": "2027-01-02T05:45:19.827Z",
+  "fetchedAt": "2027-01-02T13:25:44.818Z",
   "asOf": "2027-01-02",
   "thresholds": {
     "volWindowDays": 90,
@@ -108,9 +108,9 @@
     "isNew": false
   },
   "dominance": {
-    "latestPct": 53.75,
+    "latestPct": 54.78,
     "latestDate": "2027-01-02",
-    "changePp": -3.48,
+    "changePp": -2.45,
     "overDays": 30,
     "fromDate": "2026-12-03"
   }
